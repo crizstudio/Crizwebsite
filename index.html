@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baabri Unisex Makeover Studio</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #0d0d0d;
+  color: white;
+}
+
+/* HEADER */
+header {
+  background: url('banner.jpg') center/cover no-repeat;
+  height: 300px;
+  position: relative;
+}
+
+.overlay {
+  background: rgba(0,0,0,0.7);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  color: #00ffcc;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.tagline {
+  color: #ccc;
+  margin-top: 5px;
+}
+
+/* SECTION */
+.section {
+  padding: 25px;
+  text-align: center;
+}
+
+.section h2 {
+  margin-bottom: 15px;
+}
+
+/* CARDS */
+.card {
+  background: #1a1a1a;
+  margin: 10px auto;
+  padding: 15px;
+  border-radius: 12px;
+  max-width: 350px;
+  box-shadow: 0 0 10px rgba(0,255,204,0.1);
+}
+
+/* BUTTONS */
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  margin: 10px;
+  background: #00ffcc;
+  color: black;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+/* PRICE STYLE */
+.old {
+  text-decoration: line-through;
+  color: gray;
+  margin-right: 8px;
+}
+
+.new {
+  color: #00ffcc;
+  font-weight: bold;
+}
+
+/* GALLERY */
+.gallery img {
+  width: 90%;
+  margin: 10px;
+  border-radius: 12px;
+}
+
+/* MAP */
+.map {
+  margin-top: 20px;
+}
+
+iframe {
+  width: 90%;
+  height: 250px;
+  border-radius: 10px;
+  border: none;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  padding: 14px;
+  border-radius: 50%;
+  color: white;
+  font-size: 18px;
+  text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="overlay">
+    <h1>Baabri Unisex Makeover Studio</h1>
+    <p class="tagline">Style • Beauty • Confidence</p>
+  </div>
+</header>
+
+<div class="section">
+  <h2>Contact</h2>
+  <a class="btn" href="tel:+919061466499">Call Now</a>
+  <a class="btn" href="https://wa.me/919061466499">WhatsApp</a>
+  <p>Pathanad, Kangazha</p>
+</div>
+
+<div class="section">
+  <h2>Services</h2>
+  <div class="card">Haircut</div>
+  <div class="card">Hair Styling</div>
+  <div class="card">Hair Coloring</div>
+  <div class="card">Facial & Skin Care</div>
+</div>
+
+<div class="section">
+  <h2>Special Offers</h2>
+
+  <div class="card">
+    Cleanup <span class="old">₹350</span><span class="new">₹199</span>
+  </div>
+
+  <div class="card">
+    De-Tan <span class="old">₹450</span><span class="new">₹299</span>
+  </div>
+
+  <div class="card">
+    Facial <span class="old">₹1200</span><span class="new">₹899</span>
+  </div>
+
+</div>
+
+<div class="section gallery">
+  <h2>Our Work</h2>
+  <img src="img1.jpg">
+  <img src="img2.jpg">
+  <img src="img3.jpg">
+  <img src="img4.jpg">
+</div>
+
+<div class="section map">
+  <h2>Find Us</h2>
+  <iframe src="https://maps.google.com/maps?q=Pathanad%20Kangazha&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</div>
+
+<a class="whatsapp" href="https://wa.me/919061466499">💬</a>
+
+</body>
+</html>
